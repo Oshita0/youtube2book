@@ -1,0 +1,39 @@
+# yt2book/config.yaml
+# All tuneable pipeline parameters. Change here; don't hardcode values in scripts.
+
+# ── Source ──────────────────────────────────────────────────────────────────
+playlist_id: PLPTV0NXA_ZSgsLAr8YCgCwhPIJNNtexWu
+
+# ── Book metadata ────────────────────────────────────────────────────────────
+book_title: "Building Large Language Models from Scratch: A Complete Technical Guide"
+book_author: "Based on the Vizuara lecture series by Dr. Raj Dandekar (MIT PhD)"
+book_subtitle: "From Tokenization to Fine-Tuning — A Step-by-Step Textbook"
+
+# ── LLM settings ────────────────────────────────────────────────────────────
+# Using Google Gemini FREE tier — no credit card required!
+# Get your free key at: https://aistudio.google.com/app/apikey
+gemini_model: gemini-1.5-flash
+temperature: 0          # must stay 0 for reproducible output
+max_tokens: 4096        # per API call (one chunk)
+
+# Free tier rate limits for gemini-1.5-flash:
+#   15 requests per minute (RPM)
+#   1,500 requests per day (RPD)
+# The pipeline adds a 5s delay between calls to stay safely under 15 RPM.
+# 43 chapters x ~1 call each = ~43 API calls total. Well within 1500/day.
+
+# ── Transcript chunking ──────────────────────────────────────────────────────
+# Transcripts longer than chunk_size chars are split with overlap char overlap.
+chunk_size: 8000        # characters — ~2000 tokens of text
+overlap: 400            # overlap between consecutive chunks
+
+# ── Cleaning ────────────────────────────────────────────────────────────────
+sentences_per_paragraph: 5   # how to regroup cleaned sentences into paragraphs
+
+# ── Fetch settings ───────────────────────────────────────────────────────────
+transcript_delay_seconds: 1.2   # delay between transcript fetches (rate limit)
+api_retry_count: 3              # number of retries for API errors
+
+# ── PDF rendering ────────────────────────────────────────────────────────────
+pdf_page_size: "6in 9in"   # standard trade paperback size
+pdf_engine: weasyprint     # options: weasyprint | wkhtmltopdf

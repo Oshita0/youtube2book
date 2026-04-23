@@ -1,0 +1,19 @@
+LECTURE METADATA:
+- Lecture number: {lecture_number} of {total_lectures}
+- Title: {title}
+- Duration: {duration_min} minutes
+- Part: {chunk_part} of {chunk_total} (this is a partial transcript chunk)
+
+PREVIOUS CHAPTER CONTEXT (for continuity, do NOT repeat this content):
+{prev_context}
+
+TRANSCRIPT (source material — treat as ground truth):
+---
+{transcript}
+---
+
+TASK:
+Convert the above transcript into polished book chapter prose.
+{is_final_chunk_instruction}
+
+Remember: ONLY use what is in the transcript above. Mark any definitional additions with [STANDARD DEF].

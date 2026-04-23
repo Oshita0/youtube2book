@@ -1,0 +1,23 @@
+# Core pipeline
+google-genai>=0.3.0        # NEW SDK — replaces deprecated google-generativeai
+pyyaml>=6.0
+tqdm>=4.66
+
+# Transcript extraction
+youtube-transcript-api>=0.6.2
+yt-dlp>=2024.1.0
+
+# Text processing
+nltk>=3.8
+
+# HTML + PDF generation
+markdown>=3.5
+Pygments>=2.17
+weasyprint>=60.0
+
+
+requests
+PyYAML
+markdown
+weasyprint
+pdfkit

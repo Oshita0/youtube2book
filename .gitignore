@@ -1,0 +1,10 @@
+# Ignore generated data and outputs
+data/audio/
+data/transcripts/
+data/chapters/
+outputs/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+.DS_Store

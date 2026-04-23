@@ -1,0 +1,432 @@
+[
+  {
+    "index": 1,
+    "id": "Xpr8D6LeAtw",
+    "title": "Lecture 1: Building LLMs from scratch: Series introduction",
+    "description": null,
+    "duration": 968,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=Xpr8D6LeAtw",
+    "slug": "lecture-1-building-llms-from-scratch-series-introduction"
+  },
+  {
+    "index": 2,
+    "id": "3dWzNZXA8DY",
+    "title": "Lecture 2: Large Language Models (LLM) Basics",
+    "description": null,
+    "duration": 2022,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=3dWzNZXA8DY",
+    "slug": "lecture-2-large-language-models-llm-basics"
+  },
+  {
+    "index": 3,
+    "id": "-bsa3fCNGg4",
+    "title": "Lecture 3: Pretraining LLMs vs Finetuning LLMs",
+    "description": null,
+    "duration": 1692,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=-bsa3fCNGg4",
+    "slug": "lecture-3-pretraining-llms-vs-finetuning-llms"
+  },
+  {
+    "index": 4,
+    "id": "NLn4eetGmf8",
+    "title": "Lecture 4: What are transformers?",
+    "description": null,
+    "duration": 2439,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=NLn4eetGmf8",
+    "slug": "lecture-4-what-are-transformers"
+  },
+  {
+    "index": 5,
+    "id": "xbaYCf2FHSY",
+    "title": "Lecture 5: How does GPT-3 really work?",
+    "description": null,
+    "duration": 2885,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=xbaYCf2FHSY",
+    "slug": "lecture-5-how-does-gpt-3-really-work"
+  },
+  {
+    "index": 6,
+    "id": "z9fgKz1Drlc",
+    "title": "Lecture 6: Stages of building an LLM from Scratch",
+    "description": null,
+    "duration": 1215,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=z9fgKz1Drlc",
+    "slug": "lecture-6-stages-of-building-an-llm-from-scratch"
+  },
+  {
+    "index": 7,
+    "id": "rsy5Ragmso8",
+    "title": "Lecture 7: Code an LLM Tokenizer from Scratch in Python",
+    "description": null,
+    "duration": 4184,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=rsy5Ragmso8",
+    "slug": "lecture-7-code-an-llm-tokenizer-from-scratch-in-python"
+  },
+  {
+    "index": 8,
+    "id": "fKd8s29e-l4",
+    "title": "Lecture 8: The GPT Tokenizer: Byte Pair Encoding",
+    "description": null,
+    "duration": 3215,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=fKd8s29e-l4",
+    "slug": "lecture-8-the-gpt-tokenizer-byte-pair-encoding"
+  },
+  {
+    "index": 9,
+    "id": "iQZFH8dr2yI",
+    "title": "Lecture 9: Creating Input-Target data pairs using Python DataLoader",
+    "description": null,
+    "duration": 3345,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=iQZFH8dr2yI",
+    "slug": "lecture-9-creating-input-target-data-pairs-using-python-data"
+  },
+  {
+    "index": 10,
+    "id": "ghCSGRgVB_o",
+    "title": "Lecture 10: What are token embeddings?",
+    "description": null,
+    "duration": 3652,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=ghCSGRgVB_o",
+    "slug": "lecture-10-what-are-token-embeddings"
+  },
+  {
+    "index": 11,
+    "id": "ufrPLpKnapU",
+    "title": "Lecture 11: The importance of Positional Embeddings",
+    "description": null,
+    "duration": 2932,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=ufrPLpKnapU",
+    "slug": "lecture-11-the-importance-of-positional-embeddings"
+  },
+  {
+    "index": 12,
+    "id": "mk-6cFebjis",
+    "title": "Lecture 12: The entire Data Preprocessing Pipeline of Large Language Models (LLMs)",
+    "description": null,
+    "duration": 5655,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=mk-6cFebjis",
+    "slug": "lecture-12-the-entire-data-preprocessing-pipeline-of-large-l"
+  },
+  {
+    "index": 13,
+    "id": "XN7sevVxyUM",
+    "title": "Lecture 13: Introduction to the Attention Mechanism in Large Language Models (LLMs)",
+    "description": null,
+    "duration": 3085,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=XN7sevVxyUM",
+    "slug": "lecture-13-introduction-to-the-attention-mechanism-in-large-"
+  },
+  {
+    "index": 14,
+    "id": "eSRhpYLerw4",
+    "title": "Lecture 14: Simplified Attention Mechanism  - Coded from scratch in Python | No trainable weights",
+    "description": null,
+    "duration": 4762,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=eSRhpYLerw4",
+    "slug": "lecture-14-simplified-attention-mechanism-coded-from-scratch"
+  },
+  {
+    "index": 15,
+    "id": "UjdRN80c6p8",
+    "title": "Lecture 15: Coding the self attention mechanism with key, query and value matrices",
+    "description": null,
+    "duration": 4748,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=UjdRN80c6p8",
+    "slug": "lecture-15-coding-the-self-attention-mechanism-with-key-quer"
+  },
+  {
+    "index": 16,
+    "id": "h94TQOK7NRA",
+    "title": "Lecture 16: Causal Self Attention Mechanism  | Coded from scratch in Python",
+    "description": null,
+    "duration": 3355,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=h94TQOK7NRA",
+    "slug": "lecture-16-causal-self-attention-mechanism-coded-from-scratc"
+  },
+  {
+    "index": 17,
+    "id": "cPaBCoNdCtE",
+    "title": "Lecture 17: Multi Head Attention Part 1 - Basics and Python code",
+    "description": null,
+    "duration": 1939,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=cPaBCoNdCtE",
+    "slug": "lecture-17-multi-head-attention-part-1-basics-and-python-cod"
+  },
+  {
+    "index": 18,
+    "id": "K5u9eEaoxFg",
+    "title": "Lecture 18: Multi Head Attention Part 2 - Entire mathematics explained",
+    "description": null,
+    "duration": 3673,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=K5u9eEaoxFg",
+    "slug": "lecture-18-multi-head-attention-part-2-entire-mathematics-ex"
+  },
+  {
+    "index": 19,
+    "id": "4i23dYoXp-A",
+    "title": "Lecture 19: Birds Eye View of the LLM Architecture",
+    "description": null,
+    "duration": 2931,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=4i23dYoXp-A",
+    "slug": "lecture-19-birds-eye-view-of-the-llm-architecture"
+  },
+  {
+    "index": 20,
+    "id": "G3W-LT79LSI",
+    "title": "Lecture 20: Layer Normalization in the LLM Architecture",
+    "description": null,
+    "duration": 2337,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=G3W-LT79LSI",
+    "slug": "lecture-20-layer-normalization-in-the-llm-architecture"
+  },
+  {
+    "index": 21,
+    "id": "d_PiwZe8UF4",
+    "title": "GELU Activation Function in the LLM Architecture",
+    "description": null,
+    "duration": 1677,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=d_PiwZe8UF4",
+    "slug": "gelu-activation-function-in-the-llm-architecture"
+  },
+  {
+    "index": 22,
+    "id": "2r0QahNdwMw",
+    "title": "Shortcut connections in the LLM Architecture",
+    "description": null,
+    "duration": 1966,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=2r0QahNdwMw",
+    "slug": "shortcut-connections-in-the-llm-architecture"
+  },
+  {
+    "index": 23,
+    "id": "dvH6lFGhFrs",
+    "title": "Coding the entire LLM Transformer Block",
+    "description": null,
+    "duration": 2706,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=dvH6lFGhFrs",
+    "slug": "coding-the-entire-llm-transformer-block"
+  },
+  {
+    "index": 24,
+    "id": "G3-JgHckzjw",
+    "title": "Coding the 124 million parameter GPT-2 model",
+    "description": null,
+    "duration": 3693,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=G3-JgHckzjw",
+    "slug": "coding-the-124-million-parameter-gpt-2-model"
+  },
+  {
+    "index": 25,
+    "id": "F1Sm7z2R96w",
+    "title": "Coding GPT-2 to predict the next token",
+    "description": null,
+    "duration": 2459,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=F1Sm7z2R96w",
+    "slug": "coding-gpt-2-to-predict-the-next-token"
+  },
+  {
+    "index": 26,
+    "id": "7TKCrt--bWI",
+    "title": "Measuring the LLM loss function",
+    "description": null,
+    "duration": 3374,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=7TKCrt--bWI",
+    "slug": "measuring-the-llm-loss-function"
+  },
+  {
+    "index": 27,
+    "id": "zuj_NJNouAA",
+    "title": "Evaluating LLM performance on real dataset | Hands on project | Book data",
+    "description": null,
+    "duration": 3516,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=zuj_NJNouAA",
+    "slug": "evaluating-llm-performance-on-real-dataset-hands-on-project-"
+  },
+  {
+    "index": 28,
+    "id": "Zxf-34voZss",
+    "title": "Coding the entire LLM Pre-training Loop",
+    "description": null,
+    "duration": 2601,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=Zxf-34voZss",
+    "slug": "coding-the-entire-llm-pre-training-loop"
+  },
+  {
+    "index": 29,
+    "id": "oG1FPVnY0pI",
+    "title": "Temperature Scaling in Large Language Models (LLMs)",
+    "description": null,
+    "duration": 1592,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=oG1FPVnY0pI",
+    "slug": "temperature-scaling-in-large-language-models-llms"
+  },
+  {
+    "index": 30,
+    "id": "EhU32O7DkA4",
+    "title": "Top-k sampling in Large Language Models",
+    "description": null,
+    "duration": 1414,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=EhU32O7DkA4",
+    "slug": "top-k-sampling-in-large-language-models"
+  },
+  {
+    "index": 31,
+    "id": "Bc-9sf0VihQ",
+    "title": "Saving and loading LLM model weights using PyTorch",
+    "description": null,
+    "duration": 746,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=Bc-9sf0VihQ",
+    "slug": "saving-and-loading-llm-model-weights-using-pytorch"
+  },
+  {
+    "index": 32,
+    "id": "yXrGeDNuymY",
+    "title": "Loading pre-trained weights from OpenAI GPT-2",
+    "description": null,
+    "duration": 3021,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=yXrGeDNuymY",
+    "slug": "loading-pre-trained-weights-from-openai-gpt-2"
+  },
+  {
+    "index": 33,
+    "id": "yZpy_hsC1bE",
+    "title": "Introduction to LLM Finetuning | Python Coding with hands-on-example",
+    "description": null,
+    "duration": 1644,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=yZpy_hsC1bE",
+    "slug": "introduction-to-llm-finetuning-python-coding-with-hands-on-e"
+  },
+  {
+    "index": 34,
+    "id": "f6zqClXOh7Y",
+    "title": "Dataloaders in LLM Classification Finetuning | Python Coding | Hands on LLM project",
+    "description": null,
+    "duration": 1863,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=f6zqClXOh7Y",
+    "slug": "dataloaders-in-llm-classification-finetuning-python-coding-h"
+  },
+  {
+    "index": 35,
+    "id": "izyxvl-2JlM",
+    "title": "Coding the model architecture for LLM classification fine-tuning",
+    "description": null,
+    "duration": 2084,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=izyxvl-2JlM",
+    "slug": "coding-the-model-architecture-for-llm-classification-fine-tu"
+  },
+  {
+    "index": 36,
+    "id": "0PpxZ3kNPWo",
+    "title": "Coding a fine-tuned LLM spam classification model | From Scratch",
+    "description": null,
+    "duration": 2979,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=0PpxZ3kNPWo",
+    "slug": "coding-a-fine-tuned-llm-spam-classification-model-from-scrat"
+  },
+  {
+    "index": 37,
+    "id": "1bLhvqZzdaQ",
+    "title": "Introduction to LLM Instruction Fine-tuning | Loading Dataset | Alpaca Prompt format",
+    "description": null,
+    "duration": 1532,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=1bLhvqZzdaQ",
+    "slug": "introduction-to-llm-instruction-fine-tuning-loading-dataset-"
+  },
+  {
+    "index": 38,
+    "id": "bkUkcyL_Xxc",
+    "title": "Data Batching in LLM instruction fine-tuning | Hands on project | Live Python coding",
+    "description": null,
+    "duration": 3122,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=bkUkcyL_Xxc",
+    "slug": "data-batching-in-llm-instruction-fine-tuning-hands-on-projec"
+  },
+  {
+    "index": 39,
+    "id": "egFqsJQ9kuY",
+    "title": "Dataloaders in Instruction Fine-tuning",
+    "description": null,
+    "duration": 1465,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=egFqsJQ9kuY",
+    "slug": "dataloaders-in-instruction-fine-tuning"
+  },
+  {
+    "index": 40,
+    "id": "__OiQznq4ao",
+    "title": "Instruction fine-tuning: Loading pre-trained LLM weights",
+    "description": null,
+    "duration": 1169,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=__OiQznq4ao",
+    "slug": "instruction-fine-tuning-loading-pre-trained-llm-weights"
+  },
+  {
+    "index": 41,
+    "id": "r7unILsP0Es",
+    "title": "LLM fine-tuning training loop | Coded from scratch",
+    "description": null,
+    "duration": 1427,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=r7unILsP0Es",
+    "slug": "llm-fine-tuning-training-loop-coded-from-scratch"
+  },
+  {
+    "index": 42,
+    "id": "7m2jV7BOFkA",
+    "title": "Evaluating fine-tuned LLM using Ollama",
+    "description": null,
+    "duration": 3178,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=7m2jV7BOFkA",
+    "slug": "evaluating-fine-tuned-llm-using-ollama"
+  },
+  {
+    "index": 43,
+    "id": "_xH-jXNFRjA",
+    "title": "Build LLMs from scratch 20 minutes summary",
+    "description": null,
+    "duration": 1158,
+    "upload_date": null,
+    "url": "https://www.youtube.com/watch?v=_xH-jXNFRjA",
+    "slug": "build-llms-from-scratch-20-minutes-summary"
+  }
+]
